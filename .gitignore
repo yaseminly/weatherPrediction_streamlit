@@ -1,0 +1,30 @@
+# Environnements virtuels
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyd
+
+# Données et datasets
+raw/
+data/
+datasets/
+*.csv
+*.xlsx
+
+# Modèles entraînés
+*.h5
+*.pkl
+*.joblib
+*.model
+
+# Environnement
+.env
+*.db
+*.log
+
+# IDE
+.vscode/
+.idea/
