@@ -1,4 +1,4 @@
-# 🌦️ Weather Prediction - Backend
+# 🌦️ Weather Prediction with streamlit
 
 Application de prédiction météorologique utilisant le Machine Learning et l'API OpenWeatherMap.
 
@@ -74,5 +74,6 @@ streamlit run app.py
 
 👤 Auteur
 
-**Yasemin**
+**Yasmine Laanaya**
 - GitHub: [@yaseminly](https://github.com/yaseminly)
+
